@@ -3,6 +3,8 @@
 **在线阅读**：[GitHub](https://github.com/johboby/handoff-mvp) ｜ [Gitee](https://gitee.com/deepcy/handoff-mvp) ｜ [GitCode](https://gitcode.com/a313136031/handoff-mvp)
 **详细文档**：[docs/index.md](docs/index.md)
 
+![GitHub](https://img.shields.io/badge/GitHub-johboby-181717?logo=github) ![Gitee](https://img.shields.io/badge/Gitee-deepcy-C71D23?logo=gitee) ![GitCode](https://img.shields.io/badge/GitCode-a313136031-0096FF) ![License](https://img.shields.io/badge/License-MIT-green)
+
 
 转人工编排层原型。**不做"替代客服"，只做异常时刻的无损交接。**
 
