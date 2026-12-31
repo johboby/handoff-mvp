@@ -1,7 +1,7 @@
 # Handoff Orchestrator MVP
 
 **在线阅读**：[GitHub](https://github.com/johboby/handoff-mvp) ｜ [Gitee](https://gitee.com/deepcy/handoff-mvp) ｜ [GitCode](https://gitcode.com/a313136031/handoff-mvp)
-**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/handoff-mvp/wiki)
+**详细文档**：[docs/index.md](docs/index.md)
 
 
 转人工编排层原型。**不做"替代客服"，只做异常时刻的无损交接。**
