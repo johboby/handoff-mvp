@@ -1,5 +1,9 @@
 # Handoff Orchestrator MVP
 
+**在线阅读**：[GitHub](https://github.com/johboby/handoff-mvp) ｜ [Gitee](https://gitee.com/deepcy/handoff-mvp) ｜ [GitCode](https://gitcode.com/a313136031/handoff-mvp)
+**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/handoff-mvp/wiki)
+
+
 转人工编排层原型。**不做"替代客服"，只做异常时刻的无损交接。**
 
 零第三方依赖，Python 3 标准库（`http.server` + `sqlite3`）实现。
@@ -44,3 +48,17 @@ GET  /api/metrics
 ```
 
 完整立题、指标口径与两周排期见同级目录的 `MVP规格_转人工编排.md`。
+
+## 相关项目
+
+- [decision-ledger-mvp](https://github.com/johboby/decision-ledger-mvp) — 规则版本化 + 例外申请流 + 可回放决策卡
+- [cognitive-retention-mvp](https://github.com/johboby/cognitive-retention-mvp) — 延迟给答案 + 主动回忆的抗依赖学习脚手架
+- [publisher-skeleton](https://github.com/johboby/publisher-skeleton) — 本地、有审批、可恢复的半自动多平台发布工作台
+
+## 联系与交流
+
+- **公众号**：揽月界（企业介绍与产品动态）
+- **邮箱**：samhoclub@163.com
+- **微信**：cy321one
+- **博客**：https://johboby.github.io/lanyuejie-blog/
+- **问题反馈**：提交 [Issues](https://github.com/johboby/handoff-mvp/issues)，或通过邮箱/微信联系
